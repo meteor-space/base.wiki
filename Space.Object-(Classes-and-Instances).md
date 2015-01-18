@@ -1,5 +1,3 @@
-Space.Object
-
 Space also comes with a simple but powerful inheritance system
 that can save you from typing `prototype` all the time:
 
