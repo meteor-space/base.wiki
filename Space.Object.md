@@ -46,6 +46,8 @@ As nice little sugar on top of "standard" classical inheritance
 it also provides an easy way to work with **static** class methods and
 properties:
 
+**DEPRICATED:** This is not available anymore in version 2.2.0!
+
 ```javascript
 var BaseClass = Space.Object.extend(function() { // static constructor
 
