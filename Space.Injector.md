@@ -9,7 +9,7 @@ If an object needs some other code during runtime, it simply declares its
 
 ```javascript
 var dependendObject = {
-  Dependencies: {
+  dependencies: {
     lib: 'OtherCode'
   },
   sayHello: function() {
@@ -44,7 +44,7 @@ Of course, this also works with Javascript constructors and prototypes:
 ```javascript
 var MyClass = function() {};
 
-MyClass.prototype.Dependencies = {
+MyClass.prototype.dependencies = {
   lib: 'OtherCode'
 };
 
