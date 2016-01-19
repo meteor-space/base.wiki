@@ -3,7 +3,7 @@ that can save you from typing `prototype` all the time:
 
 ```javascript
 var BaseClass = Space.Object.extend({
-  Dependencies: { lib: 'OtherCode' },
+  dependencies: { lib: 'OtherCode' },
   sayHello: function() { this.lib.sayHello(); }
 });
 
@@ -24,7 +24,7 @@ This is also fully compatible with Coffeescript:
 
 ```coffeescript
 class AwesomeClass extends MyClass
-  Dependencies:
+  dependencies:
     prefixes: 'Prefixes'
 
   constructor: (properties) ->
@@ -46,21 +46,19 @@ As nice little sugar on top of "standard" classical inheritance
 it also provides an easy way to work with **static** class methods and
 properties:
 
-**DEPRICATED:** This is not available anymore in version 2.2.0!
-
 ```javascript
-var BaseClass = Space.Object.extend(function() { // static constructor
+var BaseClass = Space.Object.extend({
 
-  // "this" is the class (BaseClass) here
-  this.getRootClassName = function() {
-    return 'BaseClass';
-  };
+  dependencies: { lib: 'OtherCode' },
+
+  statics: {
+    getRootClassName: function() {
+      return 'BaseClass';
+    }
+  },
 
   // Return the class prototype
-  return {
-    Dependencies: { lib: 'OtherCode' }
-    sayHello: function() { this.lib.sayHello() }
-  };
+  sayHello: function() { this.lib.sayHello() }
 
 });
 
